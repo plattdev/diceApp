@@ -1,0 +1,85 @@
+@import url('reset.css');
+@import url('normalize.css');
+
+body{
+    height: 100dvh;
+    background-image: url(../img/fondoMadera.jpg);
+
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    padding: 20px;
+}
+
+.header{
+    height: 15dvh;
+    display: grid;    
+    grid-template-columns: auto repeat(9, 1fr);
+    grid-template-rows: repeat(3, auto);
+    gap: 5px;
+    justify-items: center;
+    align-items: center;
+
+    & h3{
+        grid-row: 1/4;
+        font-size: 2.5rem;
+    }
+
+}
+
+.footer{
+    height: 25dvh;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 80px 80px;
+    gap: 40px;
+    justify-self: center;
+    
+    & img{
+        width: 60px;
+        height: 60px;
+    }
+    
+    & button{
+        grid-column: 1/5;
+        height: 50px;
+        border-radius: 5px;
+        font-size: 4 rem;
+    }
+}
+
+.main{
+    height: 60dvh;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.dado{
+    width: 100px;
+    height: 100px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    cursor: pointer; /* poner porque es una imagen */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    color: black;
+
+    & h1:{
+        font-size: 50px;
+        user-select: none; /* para que no se pueda seleccionar el numero */
+    }
+}
+
+.dado6{
+    background-image: url('../img/dadoVector.svg');
+}
+.dado4{
+    background-image: url('../img/dadoVector.svg');
+}
+.dado8{
+    background-image: url('../img/dadoVector.svg');
+}
+.dado10{
+    background-image: url('../img/dadoVector.svg');
+}
